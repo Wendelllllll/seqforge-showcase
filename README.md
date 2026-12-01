@@ -21,17 +21,7 @@ I work on the product from the customer's spreadsheet through the lab's result h
 
 The platform supports **Sanger, Nanopore, Oligo and Fragment Analysis** intake. Each service has its own data requirements; method acceptance and lab processing remain service-dependent.
 
-```mermaid
-flowchart LR
-    A[Public website] --> B[Customer portal]
-    B --> C[Validated order intake]
-    C --> D[(Orders and price snapshots)]
-    D --> E[Staff and lab workspace]
-    E --> F[Plate and instrument workflows]
-    F --> G[Reviewed result publication]
-    G --> H[Private customer downloads]
-    G --> I[Email notifications]
-```
+![Conceptual workflow from customer intake through lab operations to reviewed result delivery](assets/architecture.svg)
 
 *Conceptual architecture. Infrastructure addresses, credentials and internal implementation are intentionally omitted.*
 
